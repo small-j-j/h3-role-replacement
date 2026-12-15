@@ -1,0 +1,30 @@
+# 密钥与本地环境
+.env
+.env.*
+*.key
+secrets/
+
+# 依赖与备份
+node_modules/
+__pycache__/
+*.pyc
+*.bak
+
+# 素材、成片和运行产物
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+segs/
+review-*/
+crop-check/
+outputs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
